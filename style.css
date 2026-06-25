@@ -1,0 +1,18 @@
+body{
+    text-align:center;
+    margin-top:100px;
+}
+
+#box{
+    width:100px;
+    height:100px;
+    background:red;
+    margin:auto;
+    transition: all 1s ease;
+}
+button{
+    padding: 4px;
+    background-color: black;
+    color: white;
+    border-radius:4px;
+}
